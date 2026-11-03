@@ -1,0 +1,111 @@
+
+Overview
+
+This challenge focused on foundational Linux command-line operations, hidden-file discovery, file permissions, and file-content inspection.
+
+I completed the practical tasks using Termux on Android and documented my execution steps and answers to six knowledge questions.
+
+Examiner-assessed score: 93/100
+Classification: Linux Command Master
+Result: Pass
+
+Objectives
+
+- Create and navigate directories.
+- Create and inspect text files.
+- Understand how hidden files work in Linux.
+- Inspect and configure file permissions.
+- Verify file contents and directory listings.
+- Explain the importance of Linux access permissions.
+
+Practical Tasks
+
+Level 1: Directory and File Creation
+
+Created the "HACKMINDS" directory and navigated into it.
+
+Created "mission.txt" containing:
+
+"HACKMINDS members learn Linux through practice."
+
+Commands used:
+
+mkdir HACKMINDS
+cd HACKMINDS
+touch mission.txt
+
+Level 2: Hidden File Investigation
+
+Created ".explore.txt" containing:
+
+"The real learning begins when you explore."
+
+Used "ls -a" to display hidden files and "cat" to inspect file contents.
+
+Commands used:
+
+touch .explore.txt
+ls
+ls -a
+cat .explore.txt
+
+A filename beginning with a dot is hidden from the standard "ls" listing by default. This does not encrypt the file or protect it with a password.
+
+Level 3: File Permissions
+
+Modified the permissions of "mission.txt":
+
+chmod u=rw,g=r,o= mission.txt
+ls -l mission.txt
+
+Verified permission string:
+
+-rw-r-----
+
+Numeric permission value: "640"
+
+- Owner: read and write.
+- Group: read only.
+- Others: no permissions.
+
+Level 4: Final Investigation
+
+Listed the directory contents, including hidden files, and inspected both files.
+
+The submitted terminal evidence shows two regular files:
+
+- "mission.txt"
+- ".explore.txt"
+
+The evidence shows the files and their contents. A separate command explicitly counting regular files was not shown in the screenshot.
+
+Knowledge Demonstrated
+
+The six written answers covered:
+
+1. Hidden filenames in Linux.
+2. The difference between hiding and securing a file.
+3. Normal versus inclusive directory listings.
+4. Interpreting symbolic file permissions.
+5. Converting symbolic permissions to numeric notation.
+6. Why permissions matter for access control and system security.
+
+Key Lessons
+
+- Hidden does not mean secure.
+- File permissions control which users can read, modify, or execute files.
+- "640" corresponds to "-rw-r-----".
+- Verification is an important part of practical command-line work.
+- Screenshots and written notes help document practical evidence.
+
+Evidence
+
+Attach the original Termux screenshot from the challenge submission to this repository. Keep the evidence genuine and unaltered.
+
+Reflection
+
+This challenge helped me practise Linux fundamentals in a hands-on environment. It also reinforced the importance of verifying command results and documenting what the evidence actually demonstrates.
+
+I am continuing to develop my Linux, penetration-testing, and cybersecurity skills through practical exercises and structured learning.
+
+#Linux #LinuxFundamentals #Cybersecurity #Termux #HandsOnLearning
