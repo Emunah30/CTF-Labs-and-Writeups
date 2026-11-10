@@ -1,0 +1,46 @@
+Result: PASS
+Examiner-assessed score: 85/100
+Declared completion time: 23 minutes
+Environment: Termux on Android
+
+About This Challenge
+
+This repository documents my participation in HACKMINDS Linux Challenge #002, an intermediate-level Linux file system investigation challenge.
+
+The challenge tested my ability to organize investigation workspaces, manage evidence files, discover hidden files, handle temporary files, configure access permissions, perform recursive file searches, and preserve evidence through compressed archiving and checksum verification.
+
+Skills Practised
+
+- Linux directory and file management
+- Nested directory creation
+- Hidden-file discovery
+- Temporary file management
+- File permissions and access control
+- Recursive searches using "find" and "grep"
+- Regular-file identification and counting
+- Compressed archiving with "tar"
+- SHA-256 checksum generation
+
+Key Technical Highlights
+
+File permissions: "600" — Owner read/write; group and others have no permissions.
+
+Archive: "evidence_backup.tar.gz"
+
+Integrity verification: SHA-256 checksum generated for the archive.
+
+Final assessment: 85/100 — Pass.
+
+Lessons Learned
+
+This challenge reinforced the importance of accurate command execution, verifying file operations, preserving original evidence, and documenting technical results.
+
+It also highlighted areas for improvement, particularly directory naming accuracy and consistency between execution logs and terminal evidence.
+
+Evidence
+
+The repository includes genuine terminal screenshots and challenge documentation.
+
+This project forms part of my ongoing practical Linux and cybersecurity learning journey as I develop my skills towards penetration testing.
+
+Learning by doing. Verifying every step. Improving continuously.
