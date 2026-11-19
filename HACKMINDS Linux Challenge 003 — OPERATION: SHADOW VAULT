@@ -1,0 +1,70 @@
+Participant: EmunahDate: November 18, 2026Result: 100/100 — PASS
+Completion Time: Approximately 20–25 minutes of active hands-on execution
+Challenge Duration: 75 minutes
+
+Overview
+
+OPERATION: SHADOW VAULT was a hands-on Linux challenge involving file-system investigation, password hash analysis, offline password recovery and hidden archive discovery.
+
+I completed all four stages using Linux command-line tools and documented my practical execution with terminal screenshots.
+
+Skills and Tools Practised
+
+- Linux navigation and file-system inspection
+- Hidden file and directory discovery
+- Directory creation and workspace management
+- Password hash identification and extraction
+- SHA-512 hash analysis
+- John the Ripper Jumbo
+- Wordlist-based password recovery
+- "grep", "cut", "cat", "find", "file" and "tar"
+- SHA-256 file integrity verification
+
+Challenge Execution
+
+Stage 1 — Linux Fundamentals and Workspace Setup
+
+- Navigated to the challenge directory.
+- Used "pwd" and "ls -la" to inspect the working environment.
+- Identified hidden directories and read the supplied instructions.
+- Created the required participant workspace.
+- Inspected the simulated account records.
+
+Stage 2 — Password Hash Investigation
+
+- Examined the simulated shadow record.
+- Identified the target account: "vaultuser".
+- Identified the hash type as raw SHA-512.
+- Extracted the hash using "grep" and "cut".
+- Saved the isolated hash in the designated password workspace.
+
+Stage 3 — Offline Password Recovery
+
+- Verified the John the Ripper Jumbo installation.
+- Inspected the supplied challenge wordlist.
+- Used John the Ripper to perform offline password recovery.
+- Confirmed the recovered result using "john --show".
+
+Stage 4 — Hidden Archive Discovery
+
+- Investigated the challenge directory recursively.
+- Located the hidden compressed archive.
+- Identified its file type using "file".
+- Inspected archive contents using "tar".
+- Extracted the archive into the recovery workspace.
+- Retrieved the challenge flag.
+- Verified the recovered file's integrity using "sha256sum -c FLAG.sha256".
+
+Key Learning Outcomes
+
+This challenge strengthened my understanding of Linux file-system investigation, password hash formats, offline password recovery and archive handling.
+
+It also reinforced the importance of verifying results instead of assuming that a successful command automatically means a successful operation.
+
+Final Result
+
+100/100 — PASS
+
+All four stages completed successfully within the allocated challenge time.
+
+This repository documents my practical cybersecurity learning journey through authorised training exercises.
