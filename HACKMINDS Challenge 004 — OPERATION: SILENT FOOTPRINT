@@ -1,0 +1,51 @@
+HACKMINDS Challenge 004 — OPERATION: SILENT FOOTPRINT
+
+Status: Completed — PASS
+Score: 89/100
+Environment: Android / Termux
+
+Overview
+
+This challenge involved investigating a simulated security incident using Linux authentication logs and web access logs. The objective was to identify suspicious activity, reconstruct the incident timeline, interpret HTTP responses and recover a CTF flag.
+
+Investigation activities
+
+- Analysed SSH authentication logs.
+- Identified suspicious source IP and targeted account.
+- Examined failed and successful authentication attempts.
+- Reconstructed the login and session timeline.
+- Analysed web access requests and HTTP status codes.
+- Recovered and reproduced the challenge flag.
+- Documented investigative limitations and security recommendations.
+
+Key findings
+
+- Suspicious source IP identified: "203.0.113.77"
+- Targeted account: "analyst"
+- Multiple failed SSH authentication attempts preceding a successful authentication.
+- Successful SSH authentication recorded at "09:14:22".
+- Session closure recorded at "09:27:30".
+- Six web requests analysed with responses including 200, 403 and 404.
+
+Tools and environment
+
+- Termux
+- Linux command-line utilities
+- Authentication log analysis
+- Web access log analysis
+
+Lessons learned
+
+- Authentication logs can help reconstruct suspicious login activity.
+- Web access logs provide insight into requested resources and server responses.
+- HTTP response codes must be interpreted within the limitations of the evidence.
+- Correlation of events does not automatically establish attribution.
+- Investigative reports must distinguish observed facts from assumptions.
+
+Assessment
+
+89/100 — PASS
+
+This challenge strengthened my practical skills in Linux log analysis, incident timeline reconstruction, HTTP response interpretation and evidence-based reporting.
+
+I completed the investigation using my Android phone and Termux.
