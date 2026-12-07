@@ -1,0 +1,33 @@
+Status: Completed — PASSIndependent assessment: 78/100Environment: Android / Termux
+Tool: curl 8.x
+
+Vulnerabilities investigated
+
+- Broken Access Control (IDOR)
+- Stored Cross-Site Scripting (XSS)
+
+Practical activities
+
+- Inspected the local web application.
+- Established a baseline profile request.
+- Manipulated profile identifiers to demonstrate unauthorized object access.
+- Submitted a JavaScript test payload through a POST request.
+- Retrieved stored comments and inspected the returned HTML.
+- Identified both challenge flags.
+- Documented findings, limitations and remediation recommendations.
+
+Key learning outcomes
+
+- Understanding object-level authorization failures.
+- Recognizing unsafe storage and rendering of user input.
+- Constructing and manipulating HTTP requests.
+- Analysing HTTP response headers and response bodies.
+- Distinguishing vulnerability indicators from confirmed impact.
+
+Assessment
+
+78/100 — PASS
+
+Completed using Android and Termux without access to a working laptop or Burp Suite.
+
+This challenge strengthened my practical understanding of web application vulnerabilities and evidence-based security testing.
