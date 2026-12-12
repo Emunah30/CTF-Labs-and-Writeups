@@ -1,0 +1,30 @@
+HACKMINDS Challenge 006 — Operation: Identity Fracture
+
+Status: Completed
+Assessment: 87/100 — Provisional Pass
+Date: 12 December 2026
+
+Vulnerabilities demonstrated
+
+1. IDOR: Unauthorised access to another user's synthetic workspace record through record ID manipulation.
+2. MFA workflow bypass: Access to a protected workspace despite the server reporting that MFA verification was incomplete.
+
+Environment
+
+- Android
+- Termux
+- Firefox
+- Local training lab
+
+Evidence
+
+- Authorised baseline record.
+- Unauthorised cross-user record access.
+- MFA verification challenge.
+- Protected workspace accessible with MFA state marked false.
+
+Key learning
+
+Object-level authorisation and server-side MFA enforcement are essential security controls. Successful authentication must never automatically grant access to every protected resource.
+
+Note: The 87/100 score is an independent provisional assessment, pending HACKMINDS organiser approval.
